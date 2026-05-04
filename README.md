@@ -1,0 +1,2 @@
+# RecruitSimulator_Unity
+模拟BlueArchive中的抽卡
